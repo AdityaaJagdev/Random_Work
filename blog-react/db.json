@@ -1,0 +1,20 @@
+{
+  "blogs": [
+    {
+      "id": 1,
+      "category": "Entertainment",
+      "title": "Dhrootha Telugu Web Series Review",
+      "blogger_name": "123telugu.com",
+      "image": "https://link-to-sample-image.com/123telugu.jpg",
+      "description": "Naga Chaitanya's Dhrootha Web Series is making waves online."
+    },
+    {
+      "id": 2,
+      "category": "Entertainment",
+      "title": "Johnny reacts as Ranveer thanks him for unknowingly teaching him about craft",
+      "blogger_name": "Hindustan Times",
+      "image": "https://link-to-sample-image.com/ranveer.jpg",
+      "description": "Ranveer Singh shared this year's honorary award with Johnny Depp."
+    }
+  ]
+}

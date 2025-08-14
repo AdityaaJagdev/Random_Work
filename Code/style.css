@@ -1,0 +1,50 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: radial-gradient(circle, #ffeef2, #ffb6c1);
+  font-family: 'Comic Sans MS', cursive;
+  text-align: center;
+  overflow: hidden;
+}
+
+.container {
+  padding-top: 50px;
+}
+
+.birthday-text {
+  font-size: 3rem;
+  color: #d63384;
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+}
+
+.cake-container {
+  margin-top: 30px;
+}
+
+.cake-img {
+  width: 300px;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(255, 105, 180, 0.5);
+}
+
+button {
+  margin-top: 40px;
+  padding: 12px 24px;
+  background-color: #ff69b4;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background-color: #ff1493;
+}
